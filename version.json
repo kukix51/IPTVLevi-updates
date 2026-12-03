@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "4.3",
+  "versionCode": 38,
+  "versionName": "4.4",
   "apk": "https://raw.githubusercontent.com/kukix51/IPTVLevi-updates/main/IPTV-Levichi.apk",
-  "notes": "• Películas y Series: el cursor va a las carátulas y se queda en la que abriste al volver.\n• Al volver del reproductor, el cursor sigue en Reproducir o en el episodio."
+  "notes": "• Grabaciones compartidas: conecta con tu servidor en Ajustes → Servidor y verás aquí las grabaciones que hagas desde el iPhone (☁), y podrás grabar en el servidor."
 }
