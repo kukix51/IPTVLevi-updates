@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "4.4",
+  "versionCode": 39,
+  "versionName": "4.5",
   "apk": "https://raw.githubusercontent.com/kukix51/IPTVLevi-updates/main/IPTV-Levichi.apk",
-  "notes": "• Grabaciones compartidas: conecta con tu servidor en Ajustes → Servidor y verás aquí las grabaciones que hagas desde el iPhone (☁), y podrás grabar en el servidor."
+  "notes": "• Android Auto: la app aparece en la pantalla del coche con tus canales (Favoritos, Recientes, Categorías y búsqueda por voz) y los escuchas con sonido."
 }
