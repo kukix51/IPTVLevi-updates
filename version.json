@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "4.7",
+  "versionCode": 42,
+  "versionName": "4.8",
   "apk": "https://raw.githubusercontent.com/kukix51/IPTVLevi-updates/main/IPTV-Levichi.apk",
-  "notes": "• La lista se puede cargar desde el panel de licencias: al abrir la app aparece sola.\n• Licencia por dispositivo.\n• Android Auto: tus canales con sonido."
+  "notes": "• Tus listas del panel se sincronizan solas con la app.\n• Licencia por dispositivo.\n• Android Auto: tus canales con sonido."
 }
