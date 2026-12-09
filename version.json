@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "4.6",
+  "versionCode": 41,
+  "versionName": "4.7",
   "apk": "https://raw.githubusercontent.com/kukix51/IPTVLevi-updates/main/IPTV-Levichi.apk",
-  "notes": "• Licencia: la app se activa con la clave de tu licencia (código del dispositivo + clave).\n• Android Auto: tus canales con sonido en el coche."
+  "notes": "• La lista se puede cargar desde el panel de licencias: al abrir la app aparece sola.\n• Licencia por dispositivo.\n• Android Auto: tus canales con sonido."
 }
