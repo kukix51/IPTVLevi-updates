@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "4.9",
+  "versionCode": 44,
+  "versionName": "5.0",
   "apk": "https://raw.githubusercontent.com/kukix51/IPTVLevi-updates/main/IPTV-Levichi.apk",
-  "notes": "• Seguir viendo: mantén pulsado OK (o la tecla ☰) para quitar una película.\n• Listas sincronizadas con el panel."
+  "notes": "• Misma versión en la app y en la web.\n• Audio en castellano automático en películas y series.\n• Buscador bien marcado con el mando.\n• Datos de la cuenta arriba en el inicio.\n• Carátulas con esquinas iguales al marco."
 }
