@@ -1,6 +1,6 @@
 {
-  "versionCode": 42,
-  "versionName": "4.8",
+  "versionCode": 43,
+  "versionName": "4.9",
   "apk": "https://raw.githubusercontent.com/kukix51/IPTVLevi-updates/main/IPTV-Levichi.apk",
-  "notes": "• Tus listas del panel se sincronizan solas con la app.\n• Licencia por dispositivo.\n• Android Auto: tus canales con sonido."
+  "notes": "• Seguir viendo: mantén pulsado OK (o la tecla ☰) para quitar una película.\n• Listas sincronizadas con el panel."
 }
