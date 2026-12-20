@@ -1,6 +1,6 @@
 {
-  "versionCode": 48,
-  "versionName": "5.4",
+  "versionCode": 50,
+  "versionName": "5.6",
   "apk": "https://raw.githubusercontent.com/kukix51/IPTVLevi-updates/main/IPTV-Levichi.apk",
-  "notes": "• Actualizaciones automáticas: la app avisa también al volver a ella.\n• Ventanita flotante y vídeo ajustado al girar."
+  "notes": "• Actualizaciones automáticas.\n• Ventanita flotante y vídeo ajustado al girar.\n• Web: carpetas en columna (PC) o desplegable (móvil) y botón Inicio junto al nombre."
 }
