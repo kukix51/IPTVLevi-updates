@@ -1,6 +1,6 @@
 {
-  "versionCode": 47,
-  "versionName": "5.3",
+  "versionCode": 48,
+  "versionName": "5.4",
   "apk": "https://raw.githubusercontent.com/kukix51/IPTVLevi-updates/main/IPTV-Levichi.apk",
-  "notes": "• Web en iPhone: la ventanita se puede tocar para volver a pantalla completa.\n• Misma versión en app y web."
+  "notes": "• Actualizaciones automáticas: la app avisa también al volver a ella.\n• Ventanita flotante y vídeo ajustado al girar."
 }
