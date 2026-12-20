@@ -1,6 +1,6 @@
 {
-  "versionCode": 45,
-  "versionName": "5.1",
+  "versionCode": 46,
+  "versionName": "5.2",
   "apk": "https://raw.githubusercontent.com/kukix51/IPTVLevi-updates/main/IPTV-Levichi.apk",
-  "notes": "• Las actualizaciones aparecen al momento.\n• Audio en castellano automático, buscador bien marcado, datos de la cuenta arriba."
+  "notes": "• Ventanita flotante al salir del canal (móvil).\n• Web: botón ⧉ para ver el canal en una ventanita.\n• Al girar, el vídeo se ve entero sin recortes."
 }
