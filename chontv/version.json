@@ -1,6 +1,6 @@
 {
-  "versionCode": 53,
-  "versionName": "5.9",
+  "versionCode": 54,
+  "versionName": "6.0",
   "apk": "https://raw.githubusercontent.com/kukix51/IPTVLevi-updates/main/chontv/ChonTv.apk",
-  "notes": "• Primera versión de ChonTv."
+  "notes": "• Mando a distancia y actualización automática."
 }
